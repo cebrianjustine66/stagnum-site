@@ -7,6 +7,7 @@ import Blocks from '../components/Blocks.astro';
 import Team from '../components/Team.astro';
 import p from '../content/a-propos.json';
 import { plain, rich, type Block } from '../lib';
+import { ORG_ID } from '../seo';
 
 const stepColors = ['#1799A1', '#EC7F51', '#0B3D42'];
 ---
@@ -14,6 +15,9 @@ const stepColors = ['#1799A1', '#EC7F51', '#0B3D42'];
   title={plain(p.seo.title)}
   description={plain(p.seo.description)}
   breadcrumbs={[{ name: p.breadcrumb, href: '/a-propos/' }]}
+  pageType="AboutPage"
+  about={ORG_ID}
+  withTeam
 >
   <PageHero title={rich(p.hero.title)} lead={plain(p.hero.lead)} />
 

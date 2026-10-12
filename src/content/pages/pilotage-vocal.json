@@ -3,7 +3,7 @@
   "kind": "atout",
   "brick": "aucune",
   "h1": "Un logiciel que vous pouvez aussi piloter à la voix",
-  "lead": "Sur un chantier ou dans la réserve, vous avez rarement les mains libres. Dans ces moments-là, vous dites ce que vous voulez faire, et c’est fait. Le reste du temps, tout se fait à l’écran.",
+  "lead": "Sur un chantier ou dans la réserve, vous avez rarement les mains libres. Dans ces moments-là, la **commande vocale** de Stagnum prend le relais : vous dites ce que vous voulez faire, et c’est fait. Le reste du temps, tout se fait à l’écran.",
   "voice": {
     "said": "« Qu’est-ce que j’ai à faire demain matin ? »",
     "done": [
@@ -34,7 +34,7 @@
     },
     {
       "h2": "Exemple : dans la réserve, les bras chargés",
-      "text": "Vous comptez des seaux de chlore et vous annoncez les quantités à voix haute. Avec la brique Inventaire, le stock se met à jour pendant que vous continuez votre tour."
+      "text": "Vous comptez des seaux de chlore et vous annoncez les quantités à voix haute. Avec [la brique Inventaire](/gestion-stock-magasin-piscine/), le stock se met à jour pendant que vous continuez votre tour."
     },
     {
       "h2": "La voix quand elle aide, l’écran le reste du temps",

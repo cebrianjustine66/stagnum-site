@@ -3,12 +3,17 @@
 // Les membres se règlent dans l'éditeur, rubrique « Qui sommes-nous ».
 import Icon from './Icon.astro';
 import p from '../content/a-propos.json';
+import { TEAM } from '../seo';
+// Chaque carte a une ancre (/a-propos/#prenom), vers laquelle pointe la signature des articles.
+// Ailleurs que sur « Qui sommes-nous », on la préfixe pour qu'elle reste unique dans la page.
+interface Props { idPrefix?: string }
+const { idPrefix = '' } = Astro.props;
 // Teintes des cartes des briques, plus le turquoise du logo.
 const faceColors = ['#0F5358', '#FBE6D2', '#14909A', '#F8DDD0', '#0B3D42'];
 ---
 <ul class="team">
   {p.team.members.map((m, i) => (
-    <li class="reveal" style={`--c:${faceColors[i % faceColors.length]}`}>
+    <li class="reveal" id={idPrefix + TEAM[i].id} style={`--c:${faceColors[i % faceColors.length]}`}>
       <button type="button" class="flip" aria-pressed="false" disabled={!m.bio}>
         <span class="flip-in">
           <span class="face front">
@@ -44,7 +49,7 @@ const faceColors = ['#0F5358', '#FBE6D2', '#14909A', '#F8DDD0', '#0B3D42'];
 
 <style>
   .team { list-style: none; margin: 0; padding: 0; display: flex; flex-wrap: wrap; justify-content: center; gap: 20px; }
-  .team li { width: 212px; }
+  .team li { width: 212px; scroll-margin-top: 120px; }
   .team li:nth-child(even) { margin-top: 28px; }
   .flip { display: block; width: 100%; height: 320px; padding: 0; border: 0; background: none; font: inherit; color: inherit; cursor: pointer; perspective: 1400px; border-radius: 28px; }
   .flip:disabled { cursor: default; }

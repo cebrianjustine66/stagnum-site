@@ -9,6 +9,7 @@ import { plain, rich } from '../lib';
   title={plain(d.seo.title)}
   description={plain(d.seo.description)}
   breadcrumbs={[{ name: d.breadcrumb, href: '/demande-de-devis/' }]}
+  pageType="ContactPage"
 >
   <PageHero title={rich(d.hero.title)} lead={plain(d.hero.lead)} />
   <section class="form-section">

@@ -6,6 +6,8 @@ export const SITE = {
   name: 'Stagnum',
   url: 'https://stagnum.fr',
   description: site.description,
+  // Adresses des profils de Stagnum ailleurs sur le web (LinkedIn, YouTube…).
+  sameAs: (site.sameAs ?? []).filter(Boolean),
 };
 
 // Adresse qui reçoit les demandes de devis (POST du formulaire). À renseigner selon l'hébergement retenu.

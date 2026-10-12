@@ -14,6 +14,8 @@ export const POSTS = Object.entries(files).map(([path, file]) => {
     // Sans « titre pour Google », on reprend le titre de l'article.
     frontmatter: { ...fm, title: fm.title || `${fm.h1} | Stagnum`, date: isoDate(fm.date), updated: fm.updated ? isoDate(fm.updated) : undefined },
     Content: file.Content,
+    // Texte brut de l'article, pour retrouver les pages du site qu'il cite.
+    raw: file.rawContent() as string,
     headings: file.getHeadings(),
   };
 });

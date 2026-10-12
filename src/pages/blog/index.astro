@@ -7,15 +7,35 @@ import { POSTS } from '../../data/posts';
 import c from '../../content/commun.json';
 import b from '../../content/page-blog.json';
 import { plain, rich } from '../../lib';
+import { BLOG_ID, ORG_ID, abs } from '../../seo';
 const posts = [...POSTS].sort((a, b) => b.frontmatter.date.localeCompare(a.frontmatter.date));
 const url = (p: any) => p.url;
 const fmtDate = (d: string) => new Date(d).toLocaleDateString('fr-FR', { day: 'numeric', month: 'long', year: 'numeric' });
 const [first, ...rest] = posts;
+const blogLd = {
+  '@type': 'Blog',
+  '@id': BLOG_ID,
+  name: plain(b.seo.title),
+  description: plain(b.seo.description),
+  url: abs('/blog/'),
+  inLanguage: 'fr-FR',
+  publisher: { '@id': ORG_ID },
+  blogPost: posts.map((p) => ({
+    '@type': 'BlogPosting',
+    '@id': `${abs(p.url)}#article`,
+    headline: p.frontmatter.h1,
+    url: abs(p.url),
+    datePublished: p.frontmatter.date,
+    dateModified: p.frontmatter.updated ?? p.frontmatter.date,
+  })),
+};
 ---
 <Base
   title={plain(b.seo.title)}
   description={plain(b.seo.description)}
   breadcrumbs={[{ name: b.breadcrumb, href: '/blog/' }]}
+  pageType="CollectionPage"
+  jsonld={[blogLd]}
 >
   <PageHero
     title={rich(b.hero.title)}

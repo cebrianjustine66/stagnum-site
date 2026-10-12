@@ -1,4 +1,5 @@
 {
   "description": "Stagnum est l’assistant intelligent des piscinistes : un logiciel de gestion qui prépare vos devis, factures, achats, chantiers, caisse, stock et analyses d’eau.",
-  "formEndpoint": ""
+  "formEndpoint": "",
+  "sameAs": []
 }

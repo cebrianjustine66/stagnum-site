@@ -45,6 +45,7 @@ Le thème, la date, le temps de lecture, l'icône et la couleur ont une valeur p
 ## Trois écritures à connaître
 
 - `*un passage*` entre astérisques : le passage est surligné, comme dans les titres actuels.
+- `**un passage**` entre deux astérisques : le passage est en gras. À réserver à l'expression que la page vise dans Google, une ou deux fois par page (introduction des pages de fonctionnalités, textes des étapes).
 - `[texte du lien](/tarifs/)` : un lien.
 - `{essai}`, `{nb_briques}`, `{toutes}` : remplacés par le nombre de jours d'essai et le nombre de briques (en chiffres, en lettres). Ils suivent tout seuls la rubrique « Prix et briques ».
 

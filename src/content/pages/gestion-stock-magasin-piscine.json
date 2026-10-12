@@ -3,7 +3,7 @@
   "kind": "brique",
   "brick": "inventaire",
   "h1": "La gestion de stock d’un magasin de piscine, sans tableur ni ressaisie",
-  "lead": "Votre stock se met à jour à chaque vente et à chaque livraison. Pour l’inventaire, vous comptez et Stagnum enregistre : plus de feuille à recopier le soir.",
+  "lead": "Une **gestion de stock pour magasin de piscine** qui se met à jour à chaque vente et à chaque livraison. Pour l’inventaire, vous comptez et Stagnum enregistre : plus de feuille à recopier le soir.",
   "voice": {
     "said": "« Chlore choc cinq kilos : douze seaux. Galets : huit. Il reste deux robots en exposition. »",
     "done": [
@@ -38,7 +38,7 @@
     },
     {
       "h2": "Un stock qui reste juste entre deux inventaires",
-      "text": "Avec la brique Caisse, chaque vente décompte le stock. Avec la brique Achats, chaque livraison validée l’alimente. Entre deux comptages, vos quantités restent à jour."
+      "text": "Avec [la brique Caisse](/logiciel-caisse-magasin-piscine/), chaque vente décompte le stock. Avec [la brique Achats](/logiciel-achats-pisciniste/), chaque livraison validée l’alimente. Entre deux comptages, vos quantités restent à jour."
     }
   ],
   "faq": [

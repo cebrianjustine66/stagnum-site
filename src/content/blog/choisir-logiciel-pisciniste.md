@@ -9,7 +9,7 @@ icon: "reglages"
 color: "#DDF2F3"
 ---
 
-Un logiciel de gestion se garde des années. Le bon vous fait gagner une heure par jour ; le mauvais vous en fait perdre une, et personne ne l’utilise au bout de trois mois. Voici sept critères pour choisir, classés du plus important au moins important.
+Un **logiciel de gestion pour pisciniste** se garde des années. Le bon vous fait gagner une heure par jour ; le mauvais vous en fait perdre une, et personne ne l’utilise au bout de trois mois. Voici sept critères pour choisir, classés du plus important au moins important.
 
 ## 1. Il est fait pour votre métier
 
@@ -46,18 +46,18 @@ Demandez toujours le prix pour votre effectif **en pleine saison**, pas seulemen
 
 ## 5. Vous ne payez que ce qui vous sert
 
-Un indépendant qui fait de l’entretien n’a pas besoin d’une caisse. Un magasin sans équipe de pose n’a pas besoin du suivi de chantier. Un logiciel vendu en formules vous fait payer des fonctions que vous n’ouvrirez jamais ; un logiciel modulaire vous laisse commencer petit et ajouter le reste plus tard.
+Un indépendant qui fait de l’entretien n’a pas besoin d’une caisse. Un magasin sans équipe de pose n’a pas besoin du suivi de chantier. Un logiciel vendu en formules vous fait payer des fonctions que vous n’ouvrirez jamais ; un logiciel modulaire, vendu [brique par brique](/tarifs/), vous laisse commencer petit et ajouter le reste plus tard.
 
 ## 6. Il s’adapte à vos habitudes
 
-Chaque pisciniste a sa façon de faire : les mesures qu’il relève, ce qu’il écrit sur ses devis, le délai avant de relancer un client. Si vous devez changer vos habitudes pour entrer dans le logiciel, l’équipe résistera. Vérifiez ce qui se règle, et si vous pouvez le régler vous-même.
+Chaque pisciniste a sa façon de faire : les mesures qu’il relève, ce qu’il écrit sur ses devis, le délai avant de relancer un client. Si vous devez changer vos habitudes pour entrer dans le logiciel, l’équipe résistera. Vérifiez [ce qui se règle](/logiciel-pisciniste-personnalisable/), et si vous pouvez le régler vous-même.
 
 ## 7. Il est en règle
 
 Deux obligations concernent tous les piscinistes :
 
-- **la facturation électronique**, obligatoire en réception depuis le 1er septembre 2026, et en émission pour les TPE et PME à partir du 1er septembre 2027 ;
-- **le logiciel de caisse**, qui doit garantir l’inaltérabilité, la sécurisation, la conservation et l’archivage des données si vous encaissez des particuliers.
+- **[la facturation électronique](/blog/facturation-electronique-pisciniste/)**, obligatoire en réception depuis le 1er septembre 2026, et en émission pour les TPE et PME à partir du 1er septembre 2027 ;
+- **[le logiciel de caisse](/logiciel-caisse-magasin-piscine/)**, qui doit garantir l’inaltérabilité, la sécurisation, la conservation et l’archivage des données si vous encaissez des particuliers.
 
 Demandez à l’éditeur le justificatif de conformité, par écrit.
 
@@ -69,7 +69,7 @@ Une démonstration menée par un commercial est toujours fluide. Le vrai test, c
 2. Refaites-le en entier dans le logiciel, pendant l’essai gratuit.
 3. Faites-le faire aussi à la personne de l’équipe la moins à l’aise avec l’informatique.
 
-Si cette personne y arrive seule, vous tenez le bon outil. C’est avec cette idée que nous avons conçu [Stagnum](/), un logiciel fait uniquement pour les piscinistes : vous pouvez [calculer son prix](/tarifs/) en une minute.
+Si cette personne y arrive seule, vous tenez le bon outil. C’est avec cette idée que nous avons conçu [Stagnum](/), un logiciel fait uniquement pour les piscinistes : vous pouvez [calculer son prix](/tarifs/) en une minute, ou le [comparer à Extrabat](/alternative-extrabat/) si c’est votre logiciel actuel.
 
 ## À retenir
 

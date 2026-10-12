@@ -3,7 +3,7 @@
   "kind": "brique",
   "brick": "chantiers",
   "h1": "Le suivi de chantier piscine qui vous dit ce que vous gagnez",
-  "lead": "Chaque chantier a sa fiche, son avancement et sa rentabilité. Vous savez, chantier par chantier, si vous avez gagné de l’argent, et pourquoi. L’application mobile est incluse.",
+  "lead": "Un **suivi de chantier piscine** où chaque chantier a sa fiche, son avancement et sa rentabilité. Vous savez, chantier par chantier, si vous avez gagné de l’argent, et pourquoi. L’application mobile est incluse.",
   "voice": {
     "said": "« Chantier Bernard : terrassement terminé, deux heures de plus que prévu, ajoute un sac de ciment. »",
     "done": [
@@ -26,7 +26,7 @@
     },
     {
       "h2": "Fait pour des mains occupées",
-      "text": "Sur un chantier, personne n’a envie de sortir un ordinateur. Vous parlez à votre téléphone : une étape terminée, des heures en plus, une pièce à commander. Stagnum range l’information au bon endroit."
+      "text": "Sur un chantier, personne n’a envie de sortir un ordinateur. Vous [parlez à votre téléphone](/pilotage-vocal/) : une étape terminée, des heures en plus, une pièce à commander. Stagnum range l’information au bon endroit."
     },
     {
       "h2": "Toute l’équipe voit la même chose",
@@ -38,7 +38,7 @@
     },
     {
       "h2": "Comprendre pourquoi un chantier a moins rapporté",
-      "text": "Deux heures de plus ici, un sac de ciment là : les petits écarts font fondre une marge. Comme chaque coût est noté au moment où il arrive, vous voyez ce qui a pesé et vous ajustez vos prochains devis."
+      "text": "Deux heures de plus ici, un sac de ciment là : les petits écarts font fondre une marge. Comme chaque coût est noté au moment où il arrive, vous voyez ce qui a pesé et vous ajustez [vos prochains devis](/logiciel-devis-piscine/)."
     }
   ],
   "faq": [

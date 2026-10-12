@@ -7,6 +7,8 @@ import Faq from '../components/Faq.astro';
 import Cta from '../components/Cta.astro';
 import Blocks from '../components/Blocks.astro';
 import { LANDINGS, BRIQUE_PAGES, type Landing } from '../data/pages';
+import { POSTS } from '../data/posts';
+import { APP_ID, softwareLd } from '../seo';
 import c from '../content/commun.json';
 import { faqLd, plain, rich } from '../lib';
 
@@ -15,13 +17,16 @@ export function getStaticPaths() {
 }
 const { page } = Astro.props as { page: Landing };
 const others = BRIQUE_PAGES.filter((b) => b.slug !== page.slug);
+// Les articles du blog qui renvoient vers cette page y sont cités en retour.
+const related = POSTS.filter((p) => p.raw.includes(`](/${page.slug}/)`));
 const stepColors = ['#1799A1', '#EC7F51', '#0B3D42'];
 ---
 <Base
   title={page.title}
   description={page.description}
   breadcrumbs={[{ name: page.nav, href: `/${page.slug}/` }]}
-  jsonld={[faqLd(page.faq)]}
+  about={APP_ID}
+  jsonld={[softwareLd(), faqLd(page.faq)]}
 >
   <section class="on-deep water wave-bottom hero">
     <div class="wrap hero-grid">
@@ -30,7 +35,7 @@ const stepColors = ['#1799A1', '#EC7F51', '#0B3D42'];
           <ol><li><a href="/">{c.home}</a></li><li aria-current="page">{page.nav}</li></ol>
         </nav>
         <h1>{page.h1}</h1>
-        <p class="lead">{page.lead}</p>
+        <p class="lead" set:html={rich(page.lead)} />
         <div class="btns">
           <a class="btn btn-primary" href="/tarifs/">{c.buttons.price} <Icon name="arrow" size={18} /></a>
           <a class="btn btn-ghost" href="/demande-de-devis/">{c.buttons.trial.before} <span class="long">{plain(c.buttons.trial.middle)} </span>{c.buttons.trial.after}</a>
@@ -48,7 +53,7 @@ const stepColors = ['#1799A1', '#EC7F51', '#0B3D42'];
       <aside class="what-side on-deep water reveal">
         <h2 set:html={rich(c.landing.pointsTitle)} />
         <ul class="checks">
-          {page.points.map((p) => <li>{p}</li>)}
+          {page.points.map((p) => <li set:html={rich(p)} />)}
         </ul>
         <a class="btn btn-primary" href="/tarifs/">{c.buttons.price} <Icon name="arrow" size={18} /></a>
       </aside>
@@ -58,7 +63,7 @@ const stepColors = ['#1799A1', '#EC7F51', '#0B3D42'];
             <span class="n">{i + 1}</span>
             <div class="w-card">
               <h3>{s.h2}</h3>
-              <p>{s.text}</p>
+              <p set:html={rich(s.text)} />
             </div>
           </li>
         ))}
@@ -67,6 +72,25 @@ const stepColors = ['#1799A1', '#EC7F51', '#0B3D42'];
   </section>
 
   <Faq items={page.faq} />
+
+  {related.length > 0 && (
+    <section class="related">
+      <div class="wrap">
+        <h2 class="reveal">{c.landing.relatedPosts}</h2>
+        <ul class="r-list reveal">
+          {related.map((p) => (
+            <li>
+              <a href={p.url}>
+                <small>{p.frontmatter.tag} · {p.frontmatter.minutes} {c.article.readTime}</small>
+                <strong>{p.frontmatter.h1}</strong>
+                <span>{p.frontmatter.description}</span>
+              </a>
+            </li>
+          ))}
+        </ul>
+      </div>
+    </section>
+  )}
 
   <section class="others">
     <div class="wrap">
@@ -110,6 +134,17 @@ const stepColors = ['#1799A1', '#EC7F51', '#0B3D42'];
   .what-steps li:hover .w-card { transform: translateX(6px); box-shadow: var(--lift-hover); }
   .w-card h3 { font-size: 1.35rem; line-height: 1.15; letter-spacing: -.02em; margin-bottom: 8px; }
   .w-card p { margin: 0; color: var(--ink-2); font-size: 1rem; line-height: 1.6; }
+
+  .w-card p :global(a) { color: var(--accent); font-weight: 600; }
+
+  .related { padding-top: 0; }
+  .related h2 { font-size: clamp(1.6rem, 3.2vw, 2.3rem); font-weight: 760; letter-spacing: -.035em; line-height: 1; margin-bottom: 24px; }
+  .r-list { list-style: none; margin: 0; padding: 0; display: grid; grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); gap: 20px; }
+  .r-list a { display: grid; gap: 6px; height: 100%; padding: 24px 26px; border-radius: 22px; background: #fff; border: 1px solid var(--border); box-shadow: var(--lift); color: var(--ink); text-decoration: none; transition: transform .3s cubic-bezier(.2, .8, .2, 1), box-shadow .3s ease; }
+  .r-list a:hover { transform: translateY(-4px); box-shadow: var(--lift-hover); }
+  .r-list small { font-size: .76rem; font-weight: 700; letter-spacing: .06em; text-transform: uppercase; color: var(--accent); }
+  .r-list strong { font: 720 1.2rem/1.2 var(--font-display); letter-spacing: -.015em; }
+  .r-list span { color: var(--ink-2); font-size: .95rem; line-height: 1.5; }
 
   .others { padding-top: 0; }
   .others h2 { font-size: clamp(1.6rem, 3.2vw, 2.3rem); margin-bottom: 24px; }

@@ -9,7 +9,7 @@ icon: "inventaire"
 color: "#D6E8E9"
 ---
 
-Dans un magasin de piscine, l’essentiel du chiffre se fait en quelques mois. Une rupture de chlore un samedi de juillet, c’est une vente perdue et un client qui découvre la concurrence. À l’inverse, un stock trop lourd en mars, c’est de la trésorerie qui dort. Voici une méthode en quatre étapes pour tenir l’équilibre.
+Dans un magasin de piscine, l’essentiel du chiffre se fait en quelques mois. Une rupture de chlore un samedi de juillet, c’est une vente perdue et un client qui découvre la concurrence. À l’inverse, un stock trop lourd en mars, c’est de la trésorerie qui dort. Voici une méthode en quatre étapes pour gérer le **stock d’un magasin de piscine** et tenir l’équilibre.
 
 ## 1. Classez vos produits en trois groupes
 

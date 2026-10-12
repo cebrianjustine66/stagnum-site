@@ -45,6 +45,7 @@ const BACKGROUNDS = [
 
 const HL = 'Pour surligner un passage, entourez-le d’astérisques : *comme ceci*.';
 const LINK = 'Un lien s’écrit [texte du lien](/adresse/).';
+const BOLD = `Deux astérisques mettent en gras : **comme ceci**. Réservez le gras à l’expression que la page vise dans Google, une ou deux fois. ${LINK}`;
 const TRIAL = '{essai} est remplacé par le nombre de jours d’essai.';
 const COUNT = '{nb_briques} et {toutes} sont remplacés par le nombre de briques, en chiffres et en lettres.';
 
@@ -252,7 +253,8 @@ export default config({
         icon: fields.select({ label: 'Icône', description: 'Affichée dans « À lire aussi ».', options: ICONS, defaultValue: 'devis' }),
         color: color('#DDF2F3'),
         title: text('Titre pour Google (facultatif)', 'Laissez vide pour reprendre le titre de l’article suivi de « | Stagnum ».'),
-        updated: fields.date({ label: 'Date de mise à jour (facultatif)' }),
+        updated: fields.date({ label: 'Date de mise à jour (facultatif)', description: 'À renseigner quand le texte a vraiment changé : la date s’affiche sous le titre et part chez Google.' }),
+        author: text('Auteur (facultatif)', 'Le prénom d’un membre de l’équipe, écrit comme dans « Qui sommes-nous ». Sans auteur, l’article est signé Stagnum.'),
         content: fields.mdx({
           label: 'Texte de l’article',
           description: 'Le dernier titre et la liste qui le suit forment l’encadré « À retenir ».',
@@ -298,7 +300,7 @@ export default config({
           defaultValue: 'aucune',
         }),
         h1: fields.text({ label: 'Grand titre', validation: { isRequired: true } }),
-        lead: long('Texte d’introduction'),
+        lead: long('Texte d’introduction', BOLD),
         voice: group(
           'Exemple à la voix',
           {
@@ -312,7 +314,7 @@ export default config({
         sections: fields.array(
           fields.object({
             h2: text('Titre'),
-            text: long('Texte'),
+            text: long('Texte', BOLD),
           }),
           { label: 'Étapes numérotées', description: 'Les encadrés 1, 2, 3 à droite de la liste.', itemLabel: (p) => p.fields.h2.value || 'Nouvelle étape' },
         ),
@@ -334,7 +336,7 @@ export default config({
       schema: {
         hero: group('1. Haut de page', {
           title: text('Grand titre', HL),
-          lead: long('Texte d’introduction'),
+          lead: long('Texte d’introduction', BOLD),
           proofs: list('Arguments sous les boutons', TRIAL),
         }),
         bricks: group(
@@ -810,12 +812,15 @@ export default config({
         landing: group('Pages de fonctionnalités', {
           includedSuffix: text('Fin de la pastille des atouts'),
           pointsTitle: text('Titre de l’encadré turquoise', HL),
+          relatedPosts: text('Titre des articles du blog liés', 'Les articles qui renvoient vers la page s’y affichent tout seuls.'),
           otherBricks: text('Titre de la liste des autres briques (sur une brique)'),
           allBricks: text('Titre de la liste des briques (sur un atout)'),
         }),
         article: group('Articles de blog', {
           readTime: text('Après le nombre de minutes'),
           published: text('Avant la date'),
+          updated: text('Avant la date de mise à jour'),
+          by: text('Avant le nom de l’auteur'),
           tocTitle: text('Titre du sommaire'),
           sideTitle: text('Encadré latéral : titre'),
           sideText: text('Encadré latéral : texte', TRIAL),
@@ -851,6 +856,10 @@ export default config({
         formEndpoint: text(
           'Adresse de réception du formulaire de devis',
           'L’adresse du service qui reçoit les demandes. Tant qu’elle est vide, le formulaire n’envoie rien.',
+        ),
+        sameAs: list(
+          'Profils de Stagnum sur le web',
+          'L’adresse complète de chaque profil officiel : LinkedIn, YouTube, Facebook, fiche Capterra… Transmises à Google pour relier ces profils à Stagnum.',
         ),
       },
     }),

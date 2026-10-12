@@ -5,8 +5,8 @@ import BrickMini from '../components/BrickMini.astro';
 import Icon from '../components/Icon.astro';
 import Faq from '../components/Faq.astro';
 import Cta from '../components/Cta.astro';
-import { SITE } from '../data/site';
-import { BRICKS, BRICK_COLORS, BRICK_COUNT_WORD, ALL_BRICKS_PRICES, TRIAL_DAYS, LOWEST_PRICE } from '../data/pricing';
+import { APP_ID, softwareLd } from '../seo';
+import { BRICKS, BRICK_COLORS, BRICK_COUNT_WORD, TRIAL_DAYS } from '../data/pricing';
 import Blocks from '../components/Blocks.astro';
 import a from '../content/accueil.json';
 import c from '../content/commun.json';
@@ -14,35 +14,19 @@ import { faqLd, plain, rich, type Block } from '../lib';
 
 const faq = a.faq.map((f) => ({ q: plain(f.q), a: plain(f.a) }));
 
-const software = {
-  '@context': 'https://schema.org',
-  '@type': 'SoftwareApplication',
-  name: SITE.name,
-  applicationCategory: 'BusinessApplication',
-  operatingSystem: 'Web',
-  description: SITE.description,
-  url: SITE.url,
-  offers: {
-    '@type': 'AggregateOffer',
-    priceCurrency: 'EUR',
-    lowPrice: LOWEST_PRICE,
-    highPrice: Math.max(...ALL_BRICKS_PRICES),
-    offerCount: BRICKS.length + 1,
-  },
-};
-const website = { '@context': 'https://schema.org', '@type': 'WebSite', name: SITE.name, url: SITE.url, inLanguage: 'fr-FR' };
 const num = (i: number) => String(i + 1).padStart(2, '0');
 ---
 <Base
   title={plain(a.seo.title)}
   description={plain(a.seo.description)}
-  jsonld={[software, website, faqLd(faq)]}
+  about={APP_ID}
+  jsonld={[softwareLd(), faqLd(faq)]}
 >
   <section class="on-deep water wave-bottom hero">
     <div class="wrap hero-grid">
       <div class="hero-copy">
         <h1 set:html={rich(a.hero.title)} />
-        <p class="lead">{a.hero.lead}</p>
+        <p class="lead" set:html={rich(a.hero.lead)} />
         <div class="btns">
           <a class="btn btn-primary" href="/tarifs/">{c.buttons.price} <Icon name="arrow" size={18} /></a>
           <a class="btn btn-ghost" href="/demande-de-devis/">{c.buttons.trial.before} <span class="long">{plain(c.buttons.trial.middle)} </span>{c.buttons.trial.after}</a>

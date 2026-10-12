@@ -83,7 +83,7 @@ const paragraphs = (t: string) => t.split(/\n\s*\n/).map((p) => p.trim()).filter
             {b.title && <h2 set:html={rich(b.title, 'hl hl-ink')} />}
             {paragraphs(b.text).map((p) => <p class="lead" set:html={rich(p)} />)}
           </div>
-          <Team />
+          <Team idPrefix="equipe-" />
           {b.button && b.href && <p class="center crew-more"><a class="btn btn-ghost" href={b.href}>{b.button} <Icon name="arrow" size={18} /></a></p>}
         </div>
       </section>

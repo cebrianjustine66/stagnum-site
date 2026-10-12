@@ -3,7 +3,7 @@
   "kind": "brique",
   "brick": "devis",
   "h1": "Le logiciel de devis piscine qui écrit à votre place",
-  "lead": "Vous décrivez le besoin du client en une phrase, tapée ou dictée. Stagnum prépare le devis avec les bons articles, les quantités et les prix. Vous relisez, vous envoyez.",
+  "lead": "Vous décrivez le besoin du client en une phrase, tapée ou dictée. Stagnum, le **logiciel de devis pour pisciniste**, le prépare avec les bons articles, les quantités et les prix. Vous relisez, vous envoyez.",
   "voice": {
     "said": "« Devis pour Madame Martin : remplacement du liner, bassin 8 par 4, et une pompe à chaleur. »",
     "done": [
@@ -30,11 +30,11 @@
     },
     {
       "h2": "Du devis à la facture sans ressaisie",
-      "text": "Un devis accepté devient une facture ou un chantier en un geste, si vous avez pris ces briques. Les informations du client suivent toutes seules, parce que la base clients est commune à tout Stagnum."
+      "text": "Un devis accepté devient [une facture](/logiciel-facturation-pisciniste/) ou [un chantier](/suivi-chantier-piscine/) en un geste, si vous avez pris ces briques. Les informations du client suivent toutes seules, parce que [la base clients](/fichier-client-pisciniste/) est commune à tout Stagnum."
     },
     {
       "h2": "Exemple : un liner à remplacer",
-      "text": "Vous êtes chez un client pour un liner à changer. Vous dictez le besoin au bord du bassin, Stagnum retrouve sa fiche et prépare le devis avec vos articles et vos prix. Vous relisez les lignes et vous l’envoyez avant de reprendre la route."
+      "text": "Vous êtes chez un client pour un liner à changer. Vous [dictez le besoin](/pilotage-vocal/) au bord du bassin, Stagnum retrouve sa fiche et prépare le devis avec vos articles et vos prix. Vous relisez les lignes et vous l’envoyez avant de reprendre la route."
     },
     {
       "h2": "Rien ne part sans vous",

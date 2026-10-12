@@ -9,7 +9,7 @@ icon: "chantiers"
 color: "#FBE6D2"
 ---
 
-Un carnet de commandes plein ne garantit pas une entreprise rentable. Deux chantiers vendus au même prix peuvent laisser l’un 4 000 € de marge et l’autre rien. La seule façon de le savoir est de calculer la rentabilité **chantier par chantier**.
+Un carnet de commandes plein ne garantit pas une entreprise rentable. Deux chantiers vendus au même prix peuvent laisser l’un 4 000 € de marge et l’autre rien. La seule façon de le savoir est de calculer la **rentabilité d’un chantier de piscine**, chantier par chantier.
 
 ## La formule
 

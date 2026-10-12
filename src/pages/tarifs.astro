@@ -8,6 +8,7 @@ import { TIERS, BRICKS, BRICK_COUNT_WORD, ALL_BRICKS_PRICES, ENGAGEMENTS, TRIAL_
 import Blocks from '../components/Blocks.astro';
 import t from '../content/tarifs.json';
 import { faqLd, pct, plain, rich, type Block } from '../lib';
+import { APP_ID, softwareLd } from '../seo';
 
 const faq = t.faq.map((f) => ({ q: plain(f.q), a: plain(f.a) }));
 
@@ -38,7 +39,8 @@ const examples = t.examples.items.map((x) => {
   title={plain(t.seo.title)}
   description={plain(t.seo.description)}
   breadcrumbs={[{ name: t.breadcrumb, href: '/tarifs/' }]}
-  jsonld={[faqLd(faq)]}
+  about={APP_ID}
+  jsonld={[softwareLd(), faqLd(faq)]}
 >
   <PageHero center title={rich(t.hero.title)} lead={t.hero.lead} />
 

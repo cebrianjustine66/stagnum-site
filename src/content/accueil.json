@@ -1,7 +1,7 @@
 {
   "hero": {
     "title": "L’assistant *intelligent* des piscinistes",
-    "lead": "Le logiciel de gestion qui fait la saisie à votre place : devis, factures, achats, chantiers, caisse, stock et analyse d’eau. Et il se règle à votre façon.",
+    "lead": "Le **logiciel de gestion pour pisciniste** qui fait la saisie à votre place : devis, factures, achats, chantiers, caisse, stock et analyse d’eau. Et il se règle à votre façon.",
     "proofs": [
       "Un prix par magasin",
       "Utilisateurs illimités",
@@ -159,7 +159,7 @@
     }
   ],
   "seo": {
-    "title": "Logiciel de gestion pour pisciniste : l’assistant intelligent | Stagnum",
+    "title": "Logiciel pisciniste : devis, factures, caisse, stock | Stagnum",
     "description": "Stagnum est l’assistant intelligent des piscinistes : devis, factures, achats, chantiers, caisse, stock et analyse d’eau, sans ressaisie. Un prix par magasin."
   }
 }

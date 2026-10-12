@@ -9,7 +9,7 @@ icon: "factures"
 color: "#E1F3F1"
 ---
 
-La réforme de la facturation électronique concerne toutes les entreprises françaises assujetties à la TVA, y compris les piscinistes en micro-entreprise. Elle ne change pas votre métier, mais elle change la façon dont vos factures circulent. Voici l’essentiel, sans jargon.
+La réforme de la **facturation électronique** concerne toutes les entreprises françaises assujetties à la TVA, y compris les piscinistes en micro-entreprise. Elle ne change pas votre métier, mais elle change la façon dont vos factures circulent. Voici l’essentiel, sans jargon.
 
 ## Les deux dates à connaître
 

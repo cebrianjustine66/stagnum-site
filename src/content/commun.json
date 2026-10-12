@@ -23,12 +23,15 @@
   "landing": {
     "includedSuffix": ", sans supplément",
     "pointsTitle": "Ce qu’il fait *pour vous*",
+    "relatedPosts": "Pour aller plus loin",
     "otherBricks": "Les autres briques",
     "allBricks": "Les briques de Stagnum"
   },
   "article": {
     "readTime": "min de lecture",
     "published": "Publié le",
+    "updated": "Mis à jour le",
+    "by": "Par",
     "tocTitle": "Dans cet article",
     "sideTitle": "Moins de saisie, plus de piscines.",
     "sideText": "Essayez Stagnum gratuitement pendant {essai} jours.",

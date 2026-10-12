@@ -3,7 +3,7 @@
   "kind": "atout",
   "brick": "aucune",
   "h1": "Le fichier client du pisciniste, inclus avec vos briques",
-  "lead": "Un client, un bassin, une seule fiche. Devis, factures, chantiers, ventes et analyses d’eau s’y rangent tout seuls. Elle vient avec les briques qui en ont besoin, sans ligne en plus.",
+  "lead": "Un client, un bassin, une seule fiche : c’est le **fichier client du pisciniste**. Devis, factures, chantiers, ventes et analyses d’eau s’y rangent tout seuls. Elle vient avec les briques qui en ont besoin, sans ligne en plus.",
   "voice": {
     "said": "",
     "done": []
@@ -26,7 +26,7 @@
     },
     {
       "h2": "Retrouver un client en le nommant",
-      "text": "Vous dites « ouvre la fiche de Madame Martin » et vous y êtes. Au comptoir ou sur un chantier, vous avez l’historique complet sous les yeux."
+      "text": "Vous [dites](/pilotage-vocal/) « ouvre la fiche de Madame Martin » et vous y êtes. Au comptoir ou sur un chantier, vous avez l’historique complet sous les yeux."
     },
     {
       "h2": "Exemple : un client revient au magasin",

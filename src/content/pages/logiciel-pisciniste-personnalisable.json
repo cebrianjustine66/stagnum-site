@@ -3,7 +3,7 @@
   "kind": "atout",
   "brick": "aucune",
   "h1": "Un logiciel qui se règle à votre façon de travailler",
-  "lead": "Deux piscinistes ne travaillent jamais pareil. Dans Stagnum, chaque brique se règle : ce que vous mesurez, ce que vous écrivez sur un devis, le moment où une relance part. Vous décidez une fois, le logiciel suit.",
+  "lead": "Deux piscinistes ne travaillent jamais pareil. Stagnum est un **logiciel pisciniste personnalisable**, où chaque brique se règle : ce que vous mesurez, ce que vous écrivez sur un devis, le moment où une relance part. Vous décidez une fois, le logiciel suit.",
   "voice": {
     "said": "",
     "done": []
@@ -18,15 +18,15 @@
   "sections": [
     {
       "h2": "Vos analyses d’eau, avec vos mesures",
-      "text": "Vous choisissez les paramètres qui apparaissent dans vos analyses. Si vous ne suivez pas une mesure, elle n’encombre ni votre écran ni la fiche remise au client."
+      "text": "Vous choisissez les paramètres qui apparaissent dans [vos analyses d’eau](/logiciel-analyse-eau-piscine/). Si vous ne suivez pas une mesure, elle n’encombre ni votre écran ni la fiche remise au client."
     },
     {
       "h2": "Vos devis, avec ce que vous voulez y voir",
-      "text": "Vous décidez de ce qui figure ou non sur vos devis. Une fois réglés, tous vos devis sortent à votre façon, sans retouche à chaque fois."
+      "text": "Vous décidez de ce qui figure ou non sur [vos devis](/logiciel-devis-piscine/). Une fois réglés, tous vos devis sortent à votre façon, sans retouche à chaque fois."
     },
     {
       "h2": "Vos relances, à votre rythme",
-      "text": "Vous fixez le nombre de jours après l’échéance d’une facture. Passé ce délai, la relance part automatiquement. Vous pouvez changer ce réglage quand vous voulez."
+      "text": "Vous fixez le nombre de jours après l’échéance d’[une facture](/logiciel-facturation-pisciniste/). Passé ce délai, la relance part automatiquement. Vous pouvez changer ce réglage quand vous voulez."
     },
     {
       "h2": "Exemple : deux piscinistes, deux réglages",

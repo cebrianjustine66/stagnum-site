@@ -6,6 +6,7 @@ import Header from '../components/Header.astro';
 import Footer from '../components/Footer.astro';
 import { SITE } from '../data/site';
 import c from '../content/commun.json';
+import { OG_IMAGE, SITE_ID, organizationLd, websiteLd } from '../seo';
 
 interface Props {
   title: string;
@@ -14,15 +15,21 @@ interface Props {
   jsonld?: object[];
   breadcrumbs?: { name: string; href: string }[];
   type?: 'website' | 'article';
+  // Nature de la page pour Google : page « à propos », liste d'articles, page de contact…
+  pageType?: 'WebPage' | 'AboutPage' | 'CollectionPage' | 'ContactPage';
+  // Ce dont parle la page : par défaut rien, sinon l'« @id » du logiciel, par exemple.
+  about?: string;
+  published?: string;
+  modified?: string;
+  withTeam?: boolean;
 }
-const { title, description, noindex = false, jsonld = [], breadcrumbs = [], type = 'website' } = Astro.props;
+const { title, description, noindex = false, jsonld = [], breadcrumbs = [], type = 'website', pageType = 'WebPage', about, published, modified, withTeam = false } = Astro.props;
 const canonical = new URL(Astro.url.pathname, SITE.url).href;
-const ogImage = new URL('/og.png', SITE.url).href;
 
 const crumbs = breadcrumbs.length
   ? [{
-      '@context': 'https://schema.org',
       '@type': 'BreadcrumbList',
+      '@id': `${canonical}#fil`,
       itemListElement: [{ name: c.home, href: '/' }, ...breadcrumbs].map((c, i) => ({
         '@type': 'ListItem',
         position: i + 1,
@@ -31,12 +38,23 @@ const crumbs = breadcrumbs.length
       })),
     }]
   : [];
-const org = {
+const page = {
+  '@type': pageType,
+  '@id': `${canonical}#page`,
+  url: canonical,
+  name: title,
+  description,
+  inLanguage: 'fr-FR',
+  isPartOf: { '@id': SITE_ID },
+  primaryImageOfPage: { '@type': 'ImageObject', ...OG_IMAGE },
+  ...(about && { about: { '@id': about } }),
+  ...(crumbs.length && { breadcrumb: { '@id': `${canonical}#fil` } }),
+  ...(published && { datePublished: published, dateModified: modified ?? published }),
+};
+// Un seul graphe par page : les éléments propres à la page y perdent leur « @context » individuel.
+const graph = {
   '@context': 'https://schema.org',
-  '@type': 'Organization',
-  name: SITE.name,
-  url: SITE.url,
-  logo: new URL('/favicon-64.png', SITE.url).href,
+  '@graph': [organizationLd(withTeam), websiteLd(), page, ...crumbs, ...jsonld.map(({ '@context': _, ...d }: any) => d)],
 };
 ---
 <!doctype html>
@@ -47,7 +65,7 @@ const org = {
     <title>{title}</title>
     <meta name="description" content={description} />
     <link rel="canonical" href={canonical} />
-    {noindex && <meta name="robots" content="noindex, follow" />}
+    <meta name="robots" content={noindex ? 'noindex, follow' : 'index, follow, max-image-preview:large, max-snippet:-1'} />
     <link rel="icon" type="image/png" href="/favicon-64.png" />
     <link rel="apple-touch-icon" href="/apple-touch-icon.png" />
     <link rel="sitemap" href="/sitemap-index.xml" />
@@ -58,9 +76,17 @@ const org = {
     <meta property="og:title" content={title} />
     <meta property="og:description" content={description} />
     <meta property="og:url" content={canonical} />
-    <meta property="og:image" content={ogImage} />
+    <meta property="og:image" content={OG_IMAGE.url} />
+    <meta property="og:image:width" content={String(OG_IMAGE.width)} />
+    <meta property="og:image:height" content={String(OG_IMAGE.height)} />
+    <meta property="og:image:alt" content={SITE.description} />
+    {published && <meta property="article:published_time" content={published} />}
+    {published && <meta property="article:modified_time" content={modified ?? published} />}
     <meta name="twitter:card" content="summary_large_image" />
-    {[org, ...crumbs, ...jsonld].map((d) => <script type="application/ld+json" set:html={JSON.stringify(d)} />)}
+    <meta name="twitter:title" content={title} />
+    <meta name="twitter:description" content={description} />
+    <meta name="twitter:image" content={OG_IMAGE.url} />
+    <script type="application/ld+json" set:html={JSON.stringify(graph).replace(/</g, '\\u003c')} />
     <script is:inline>
       document.documentElement.classList.remove('no-js');
       // Une page ouverte par un lien démarre toujours en haut : certains navigateurs

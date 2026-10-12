@@ -3,7 +3,7 @@
   "kind": "brique",
   "brick": "eau",
   "h1": "Le logiciel d’analyse d’eau de piscine pour les professionnels",
-  "lead": "Vous relevez les mesures, Stagnum les range dans la fiche du bassin et vous aide à expliquer le traitement au client, avec des mots simples.",
+  "lead": "Avec ce **logiciel d’analyse d’eau de piscine**, vous relevez les mesures : Stagnum les range dans la fiche du bassin et vous aide à expliquer le traitement au client, avec des mots simples.",
   "voice": {
     "said": "« Analyse pour Monsieur Petit : pH 7,8, chlore libre 0,5, TAC 60, stabilisant 80. »",
     "done": [
@@ -30,7 +30,7 @@
     },
     {
       "h2": "Au comptoir comme au bord du bassin",
-      "text": "L’analyse se fait au magasin, quand le client apporte son échantillon, ou chez lui pendant une visite d’entretien. Dans les deux cas, elle rejoint la même fiche."
+      "text": "L’analyse se fait au magasin, quand le client apporte son échantillon, ou chez lui pendant une visite d’entretien. Dans les deux cas, elle rejoint [la même fiche](/fichier-client-pisciniste/)."
     },
     {
       "h2": "Exemple : un client au comptoir avec son échantillon",
@@ -38,7 +38,7 @@
     },
     {
       "h2": "Vos paramètres, pas ceux d’un autre",
-      "text": "Vous choisissez les mesures qui apparaissent dans vos analyses. Celles que vous ne suivez pas n’encombrent ni votre écran ni la fiche remise au client."
+      "text": "Vous [choisissez les mesures](/logiciel-pisciniste-personnalisable/) qui apparaissent dans vos analyses. Celles que vous ne suivez pas n’encombrent ni votre écran ni la fiche remise au client."
     }
   ],
   "faq": [

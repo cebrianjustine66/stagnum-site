@@ -9,7 +9,7 @@ icon: "devis"
 color: "#F3EDE2"
 ---
 
-Un devis signé est un contrat. S’il est incomplet, il vous protège mal en cas de litige, et il peut vous valoir une amende lors d’un contrôle. Voici ce qu’un devis de piscine doit contenir, et ce que les piscinistes oublient le plus souvent.
+Un devis signé est un contrat. S’il est incomplet, il vous protège mal en cas de litige, et il peut vous valoir une amende lors d’un contrôle. Voici ce qu’un **devis de piscine** doit contenir, et ce que les piscinistes oublient le plus souvent.
 
 ## Quand le devis est-il obligatoire ?
 

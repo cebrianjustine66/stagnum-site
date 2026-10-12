@@ -1,5 +1,7 @@
 User-agent: *
 Allow: /
 Disallow: /merci/
+Disallow: /keystatic
+Disallow: /api/
 
 Sitemap: https://stagnum.fr/sitemap-index.xml

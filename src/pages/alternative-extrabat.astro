@@ -8,6 +8,7 @@ import Blocks from '../components/Blocks.astro';
 import c from '../content/commun.json';
 import x from '../content/comparatif.json';
 import { faqLd, plain, rich, type Block } from '../lib';
+import { APP_ID, softwareLd } from '../seo';
 
 const faq = x.faq.map((f) => ({ q: plain(f.q), a: plain(f.a) }));
 ---
@@ -15,7 +16,8 @@ const faq = x.faq.map((f) => ({ q: plain(f.q), a: plain(f.a) }));
   title={plain(x.seo.title)}
   description={plain(x.seo.description)}
   breadcrumbs={[{ name: x.breadcrumb, href: '/alternative-extrabat/' }]}
-  jsonld={[faqLd(faq)]}
+  about={APP_ID}
+  jsonld={[softwareLd(), faqLd(faq)]}
 >
   <PageHero
     crumbs={[{ name: x.hero.crumb }]}

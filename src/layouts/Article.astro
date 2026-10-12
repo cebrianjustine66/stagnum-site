@@ -8,28 +8,35 @@ import c from '../content/commun.json';
 import blog from '../content/page-blog.json';
 import { plain } from '../lib';
 import { POSTS } from '../data/posts';
+import { BLOG_ID, OG_IMAGE, ORG_ID, authorOf, personLd } from '../seo';
 const { frontmatter: fm, headings = [] } = Astro.props;
 const url = new URL(Astro.url.pathname, SITE.url).href;
 const fmtDate = (d: string) => new Date(d).toLocaleDateString('fr-FR', { day: 'numeric', month: 'long', year: 'numeric' });
 const toc = headings.filter((h: any) => h.depth === 2);
 const others = POSTS.filter((p) => p.frontmatter.h1 !== fm.h1);
+const author = authorOf(fm.author);
 const article = {
-  '@context': 'https://schema.org',
-  '@type': 'Article',
+  '@type': 'BlogPosting',
+  '@id': `${url}#article`,
   headline: fm.h1,
   description: fm.description,
   datePublished: fm.date,
   dateModified: fm.updated ?? fm.date,
   inLanguage: 'fr-FR',
-  mainEntityOfPage: url,
-  author: { '@type': 'Organization', name: SITE.name, url: SITE.url },
-  publisher: { '@type': 'Organization', name: SITE.name, url: SITE.url },
+  articleSection: fm.tag,
+  image: OG_IMAGE.url,
+  mainEntityOfPage: { '@id': `${url}#page` },
+  isPartOf: { '@id': BLOG_ID },
+  author: author ? personLd(author) : { '@id': ORG_ID },
+  publisher: { '@id': ORG_ID },
 };
 ---
 <Base
   title={fm.title}
   description={fm.description}
   type="article"
+  published={fm.date}
+  modified={fm.updated}
   breadcrumbs={[{ name: blog.breadcrumb, href: '/blog/' }, { name: fm.h1, href: Astro.url.pathname }]}
   jsonld={[article]}
 >
@@ -38,6 +45,8 @@ const article = {
       <span class="a-tag">{fm.tag}</span>
       <span><Icon name="horloge" size={16} /> {fm.minutes} {c.article.readTime}</span>
       <span>{c.article.published} <time datetime={fm.date}>{fmtDate(fm.date)}</time></span>
+      {fm.updated && fm.updated !== fm.date && <span>{c.article.updated} <time datetime={fm.updated}>{fmtDate(fm.updated)}</time></span>}
+      {author && <span>{c.article.by} <a href={`/a-propos/#${author.id}`} rel="author">{author.name}</a></span>}
     </p>
   </PageHero>
 

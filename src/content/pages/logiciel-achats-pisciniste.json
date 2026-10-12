@@ -3,7 +3,7 @@
   "kind": "brique",
   "brick": "achats",
   "h1": "Vos achats saisis tout seuls, à partir du bon de livraison",
-  "lead": "Une commande arrive. Vous déposez le bon de livraison dans Stagnum, qui en lit les lignes et remplit l’achat. Vous n’avez plus à retaper les références une par une.",
+  "lead": "Une commande arrive. Vous déposez le bon de livraison dans Stagnum : le **logiciel de gestion des achats pour pisciniste** en lit les lignes et remplit l’achat. Vous n’avez plus à retaper les références une par une.",
   "voice": {
     "said": "",
     "done": []
@@ -26,7 +26,7 @@
     },
     {
       "h2": "Des achats qui servent au reste",
-      "text": "Un achat bien saisi ne dort pas dans un classeur. Avec la brique Inventaire, les quantités reçues entrent en stock ; avec les Chantiers, vos coûts de matériaux sont justes."
+      "text": "Un achat bien saisi ne dort pas dans un classeur. Avec [la brique Inventaire](/gestion-stock-magasin-piscine/), les quantités reçues entrent en stock ; avec [les Chantiers](/suivi-chantier-piscine/), vos coûts de matériaux sont justes."
     },
     {
       "h2": "Exemple : une livraison un lundi matin",

@@ -9,7 +9,7 @@ icon: "factures"
 color: "#E1F3F1"
 ---
 
-Une facture en retard n’est pas toujours un client de mauvaise foi. Le plus souvent, elle a été oubliée, ou elle attend dans une boîte mail. Une relance rapide et courtoise règle la plupart des cas. Voici une méthode en quatre étapes.
+Une facture en retard n’est pas toujours un client de mauvaise foi. Le plus souvent, elle a été oubliée, ou elle attend dans une boîte mail. Une relance rapide et courtoise règle la plupart des cas. Voici une méthode en quatre étapes pour **relancer une facture impayée**.
 
 ## 1. Prévenir avant l’échéance
 
