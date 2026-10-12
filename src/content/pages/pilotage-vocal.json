@@ -13,6 +13,7 @@
     ]
   },
   "included": "Présent dans chaque brique",
+  "pointsTitle": "Ce que vous pouvez faire *à la voix*",
   "points": [
     "Voix incluse dans chaque brique",
     "Aucune commande à apprendre",
@@ -53,9 +54,87 @@
     {
       "q": "La voix fonctionne-t-elle sur un chantier bruyant ?",
       "a": "Stagnum est conçu pour le terrain. Le plus simple est de l’essayer dans vos conditions pendant les deux semaines d’essai gratuit."
+    },
+    {
+      "q": "Faut-il apprendre des commandes vocales ?",
+      "a": "Non. Vous parlez normalement, avec vos mots de métier."
+    },
+    {
+      "q": "La voix fonctionne-t-elle sur téléphone ?",
+      "a": "Oui. Elle s’utilise sur téléphone, en magasin et sur le terrain."
     }
   ],
-  "blocks": [],
+  "blocks": [
+    {
+      "discriminant": "tableau",
+      "value": {
+        "title": "Clavier ou voix : *à chaque moment son outil*",
+        "intro": "",
+        "head": {
+          "first": "Situation",
+          "second": "Le plus pratique",
+          "third": "Exemple"
+        },
+        "rows": [
+          {
+            "label": "Sur un chantier, les mains prises",
+            "a": "La voix",
+            "b": "Dicter l’avancement et les heures passées"
+          },
+          {
+            "label": "Dans la réserve, les bras chargés",
+            "a": "La voix",
+            "b": "Annoncer les quantités comptées"
+          },
+          {
+            "label": "Chez un client, au bord du bassin",
+            "a": "La voix",
+            "b": "Dicter le besoin pour préparer un devis"
+          },
+          {
+            "label": "Au bureau ou au comptoir",
+            "a": "Le clavier",
+            "b": "Relire, corriger, valider"
+          }
+        ],
+        "highlight": false,
+        "background": "sable"
+      }
+    },
+    {
+      "discriminant": "etapes",
+      "value": {
+        "title": "Comment ça se passe, *concrètement*",
+        "steps": [
+          {
+            "title": "Dites ce que vous voulez faire",
+            "text": "Avec vos mots de métier, sans commande à apprendre."
+          },
+          {
+            "title": "Stagnum prépare",
+            "text": "Un devis, la mise à jour d’un chantier, un comptage de stock."
+          },
+          {
+            "title": "Vous validez",
+            "text": "Rien ne part sans vous, sauf ce que vous avez choisi d’automatiser."
+          }
+        ]
+      }
+    },
+    {
+      "discriminant": "liste",
+      "value": {
+        "title": "Ce que vous pouvez *dire à Stagnum*",
+        "intro": "Trois exemples, tels qu’on les dit sur le terrain :",
+        "items": [
+          "« Devis pour Madame Martin : remplacement du liner, bassin 8 par 4, et une pompe à chaleur. » Le [devis](/logiciel-devis-piscine/) est prêt à relire.",
+          "« Facture le chantier Durand. » La [facture](/logiciel-facturation-pisciniste/) est créée à partir du chantier.",
+          "« Ouvre la fiche de Madame Martin. » Vous avez son bassin et son historique sous les yeux."
+        ],
+        "background": "fonce"
+      }
+    }
+  ],
   "order": 11,
   "withBricks": "Dans toutes les briques",
   "title": "Logiciel pisciniste à commande vocale | Stagnum",

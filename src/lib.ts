@@ -37,6 +37,7 @@ type Background = 'clair' | 'sable' | 'fonce';
 export type Block =
   | { discriminant: 'texte'; value: { title: string; text: string; background: Background } }
   | { discriminant: 'liste'; value: { title: string; intro: string; items: string[]; background: Background } }
+  | { discriminant: 'tableau'; value: { title: string; intro: string; head: { first: string; second: string; third: string }; rows: { label: string; a: string; b: string }[]; highlight: boolean; background: Background } }
   | { discriminant: 'cartes'; value: { title: string; cards: { icon: string; title: string; text: string; href: string }[] } }
   | { discriminant: 'etapes'; value: { title: string; steps: { title: string; text: string }[] } }
   | { discriminant: 'equipe'; value: { title: string; text: string; button: string; href: string } }

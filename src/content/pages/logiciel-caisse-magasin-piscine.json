@@ -9,6 +9,7 @@
     "done": []
   },
   "included": "",
+  "pointsTitle": "Ce que fait *la brique Caisse*",
   "points": [
     "Encaissement rapide au comptoir",
     "Ventes rattachées à la fiche client",
@@ -58,9 +59,84 @@
     {
       "q": "J’ai plusieurs magasins : puis-je les relier ?",
       "a": "Oui. Chaque magasin a son abonnement, et vous pouvez les relier entre eux pour partager vos clients et suivre l’ensemble."
+    },
+    {
+      "q": "Un saisonnier peut-il encaisser dès son premier jour ?",
+      "a": "Oui, c’est l’objectif : l’écran de caisse va à l’essentiel, le produit, le client, le paiement."
     }
   ],
-  "blocks": [],
+  "blocks": [
+    {
+      "discriminant": "tableau",
+      "value": {
+        "title": "La caisse d’un magasin de piscine, *avant et avec Stagnum*",
+        "intro": "",
+        "head": {
+          "first": "",
+          "second": "Avec une caisse à part",
+          "third": "Avec la brique Caisse"
+        },
+        "rows": [
+          {
+            "label": "Historique du client",
+            "a": "Inconnu au comptoir",
+            "b": "Ses achats et son bassin sous les yeux"
+          },
+          {
+            "label": "Stock",
+            "a": "Décompté à la main, ou à l’inventaire",
+            "b": "Décompté à chaque vente, avec la brique Inventaire"
+          },
+          {
+            "label": "Saisonniers",
+            "a": "Souvent un coût par utilisateur",
+            "b": "Un prix par magasin, quel que soit le nombre de vendeurs"
+          },
+          {
+            "label": "Prise en main",
+            "a": "Une formation à prévoir",
+            "b": "Un écran qui va à l’essentiel : le produit, le client, le paiement"
+          }
+        ],
+        "highlight": true,
+        "background": "sable"
+      }
+    },
+    {
+      "discriminant": "etapes",
+      "value": {
+        "title": "Une vente au comptoir, *en trois gestes*",
+        "steps": [
+          {
+            "title": "Choisissez le produit",
+            "text": "L’écran de caisse va à l’essentiel, même pour un saisonnier le premier jour."
+          },
+          {
+            "title": "Retrouvez le client",
+            "text": "La vente rejoint [sa fiche](/fichier-client-pisciniste/), avec son bassin et ses achats."
+          },
+          {
+            "title": "Encaissez",
+            "text": "Le stock est décompté si vous avez [la brique Inventaire](/gestion-stock-magasin-piscine/)."
+          }
+        ]
+      }
+    },
+    {
+      "discriminant": "liste",
+      "value": {
+        "title": "Les quatre exigences *d’une caisse certifiée*",
+        "intro": "La loi impose aux commerçants un logiciel de caisse qui garantit quatre points. La caisse de Stagnum est certifiée conforme, et vous recevez le justificatif à présenter en cas de contrôle.",
+        "items": [
+          "L’inaltérabilité des données",
+          "La sécurisation des données",
+          "La conservation des données",
+          "L’archivage des données"
+        ],
+        "background": "fonce"
+      }
+    }
+  ],
   "order": 5,
   "withBricks": "",
   "title": "Logiciel de caisse pour magasin de piscine | Stagnum",

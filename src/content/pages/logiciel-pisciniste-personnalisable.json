@@ -9,6 +9,7 @@
     "done": []
   },
   "included": "Présente dans chaque brique",
+  "pointsTitle": "Ce qui se règle *dans Stagnum*",
   "points": [
     "Chaque brique a ses réglages",
     "Paramètres des analyses d’eau au choix",
@@ -49,9 +50,82 @@
     {
       "q": "La personnalisation est-elle payante ?",
       "a": "Non. Les réglages font partie de chaque brique."
+    },
+    {
+      "q": "Que peut-on régler dans Stagnum ?",
+      "a": "Par exemple les paramètres de vos analyses d’eau, le contenu de vos devis et le nombre de jours avant la relance d’une facture. Chaque brique a ses réglages."
+    },
+    {
+      "q": "Peut-on revenir sur un réglage ?",
+      "a": "Oui. Tous les réglages se modifient quand vous voulez."
     }
   ],
-  "blocks": [],
+  "blocks": [
+    {
+      "discriminant": "tableau",
+      "value": {
+        "title": "Ce qui se règle, *brique par brique*",
+        "intro": "",
+        "head": {
+          "first": "Brique",
+          "second": "Ce que vous réglez",
+          "third": "Ce que ça change"
+        },
+        "rows": [
+          {
+            "label": "[Analyse d’eau](/logiciel-analyse-eau-piscine/)",
+            "a": "Les mesures affichées dans vos analyses",
+            "b": "Rien d’inutile à l’écran ni sur la fiche remise au client"
+          },
+          {
+            "label": "[Devis](/logiciel-devis-piscine/)",
+            "a": "Ce qui figure ou non sur vos devis",
+            "b": "Tous vos devis sortent à votre façon, sans retouche"
+          },
+          {
+            "label": "[Factures](/logiciel-facturation-pisciniste/)",
+            "a": "Le nombre de jours avant la relance",
+            "b": "La relance part toute seule, à votre rythme"
+          }
+        ],
+        "highlight": false,
+        "background": "sable"
+      }
+    },
+    {
+      "discriminant": "etapes",
+      "value": {
+        "title": "Régler Stagnum, *sans technicien*",
+        "steps": [
+          {
+            "title": "Démarrez avec les réglages par défaut",
+            "text": "Vous n’avez rien à régler le premier jour."
+          },
+          {
+            "title": "Ajustez quand le besoin se présente",
+            "text": "Ce sont des réglages simples, que vous faites vous-même."
+          },
+          {
+            "title": "Changez d’avis quand vous voulez",
+            "text": "Chaque réglage reste modifiable."
+          }
+        ]
+      }
+    },
+    {
+      "discriminant": "liste",
+      "value": {
+        "title": "Ce que la personnalisation *ne vous demande pas*",
+        "intro": "",
+        "items": [
+          "Un supplément : les réglages font partie de chaque brique",
+          "Un technicien : vous réglez vous-même",
+          "Un paramétrage avant de commencer : les réglages par défaut suffisent pour démarrer"
+        ],
+        "background": "fonce"
+      }
+    }
+  ],
   "order": 10,
   "withBricks": "Dans toutes les briques",
   "title": "Logiciel pisciniste personnalisable | Stagnum",

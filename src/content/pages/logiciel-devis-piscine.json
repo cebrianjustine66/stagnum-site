@@ -13,6 +13,7 @@
     ]
   },
   "included": "",
+  "pointsTitle": "Ce que fait *la brique Devis*",
   "points": [
     "Devis préparés à partir d’une simple phrase, tapée ou dictée",
     "Catalogue d’articles et de prestations à vos prix",
@@ -53,9 +54,88 @@
     {
       "q": "L’intelligence artificielle peut-elle envoyer un devis sans moi ?",
       "a": "Non. Stagnum prépare le devis, et c’est vous qui le validez et qui l’envoyez."
+    },
+    {
+      "q": "Peut-on modifier un devis préparé par Stagnum ?",
+      "a": "Oui. Chaque ligne reste modifiable avant l’envoi : un article, une quantité, un prix."
+    },
+    {
+      "q": "Stagnum utilise-t-il mes propres prix ?",
+      "a": "Oui. Stagnum travaille avec votre catalogue d’articles et de prestations, à vos tarifs."
     }
   ],
-  "blocks": [],
+  "blocks": [
+    {
+      "discriminant": "tableau",
+      "value": {
+        "title": "Un devis de piscine, *avant et avec Stagnum*",
+        "intro": "",
+        "head": {
+          "first": "",
+          "second": "Sans Stagnum",
+          "third": "Avec la brique Devis"
+        },
+        "rows": [
+          {
+            "label": "Où vous le faites",
+            "a": "Le soir au bureau, à partir de vos notes",
+            "b": "Chez le client, au bord du bassin"
+          },
+          {
+            "label": "Comment vous le saisissez",
+            "a": "Ligne par ligne, article par article",
+            "b": "En une phrase, tapée ou dictée"
+          },
+          {
+            "label": "La fiche du client",
+            "a": "À créer ou à rechercher à la main",
+            "b": "Créée ou retrouvée automatiquement"
+          },
+          {
+            "label": "Après l’accord du client",
+            "a": "La facture est à ressaisir",
+            "b": "Le devis devient une facture ou un chantier"
+          }
+        ],
+        "highlight": true,
+        "background": "sable"
+      }
+    },
+    {
+      "discriminant": "etapes",
+      "value": {
+        "title": "Préparer un devis *en trois gestes*",
+        "steps": [
+          {
+            "title": "Décrivez le besoin",
+            "text": "Une phrase suffit, tapée ou dictée : le client, le bassin, la prestation."
+          },
+          {
+            "title": "Relisez le devis",
+            "text": "Stagnum l’a rempli avec vos articles, vos quantités et vos prix. Chaque ligne reste modifiable."
+          },
+          {
+            "title": "Envoyez-le",
+            "text": "Le devis part quand vous l’avez validé, jamais avant."
+          }
+        ]
+      }
+    },
+    {
+      "discriminant": "liste",
+      "value": {
+        "title": "La brique Devis est faite pour vous *si…*",
+        "intro": "",
+        "items": [
+          "Vous faites vos devis le soir, après la journée de chantier",
+          "Vos devis arrivent quand le client a déjà la tête ailleurs",
+          "Vous voulez chiffrer depuis votre téléphone, chez le client",
+          "Vous voulez qu’un devis accepté devienne [une facture](/logiciel-facturation-pisciniste/) sans le retaper"
+        ],
+        "background": "fonce"
+      }
+    }
+  ],
   "order": 1,
   "withBricks": "",
   "title": "Logiciel de devis piscine pour piscinistes | Stagnum",

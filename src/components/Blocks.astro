@@ -35,6 +35,30 @@ const paragraphs = (t: string) => t.split(/\n\s*\n/).map((p) => p.trim()).filter
         </div>
       </section>
     )}
+    {type === 'tableau' && (
+      <section class={`block ${bg[b.background]}`}>
+        <div class="wrap t-wrap reveal">
+          {b.title && <h2 class="center" set:html={rich(b.title, 'hl hl-ink')} />}
+          {b.intro && <p class="lead t-intro" set:html={rich(b.intro)} />}
+          <div class="t-scroll">
+            <table class={`t ${b.highlight ? 'highlight' : ''}`}>
+              <thead>
+                <tr>{[b.head.first, b.head.second, b.head.third].map((h) => <th scope="col">{h}</th>)}</tr>
+              </thead>
+              <tbody>
+                {b.rows.map((r) => (
+                  <tr>
+                    <th scope="row" set:html={rich(r.label)} />
+                    <td set:html={rich(r.a)} />
+                    <td set:html={rich(r.b)} />
+                  </tr>
+                ))}
+              </tbody>
+            </table>
+          </div>
+        </div>
+      </section>
+    )}
     {type === 'cartes' && (
       <section class="block">
         <div class="wrap">
@@ -118,6 +142,24 @@ const paragraphs = (t: string) => t.split(/\n\s*\n/).map((p) => p.trim()).filter
   .block .tint .go { position: absolute; bottom: 26px; right: 28px; opacity: .6; }
   .block .card { transition: transform .22s ease, box-shadow .22s ease, border-color .22s ease; }
   .block .card:hover { transform: translateY(-5px); box-shadow: var(--lift-hover); border-color: var(--aqua); }
+
+  .t-wrap { max-width: 1000px; }
+  .block .t-intro { max-width: 62ch; margin: -12px auto 30px; text-align: center; }
+  .t-scroll { overflow-x: auto; border-radius: 22px; background: #fff; border: 1px solid var(--border); box-shadow: var(--lift); }
+  .t { width: 100%; min-width: 560px; border-collapse: collapse; font-size: 1rem; line-height: 1.45; }
+  .t th, .t td { text-align: left; padding: 16px 20px; border-bottom: 1px solid var(--border); vertical-align: top; }
+  .t thead th { background: var(--deep); color: #fff; font: 700 .95rem var(--font-display); letter-spacing: .01em; border: 0; }
+  .t tbody th { width: 24%; font-weight: 700; color: var(--ink); }
+  .t tbody td { color: var(--ink-2); }
+  .t tbody tr:last-child th, .t tbody tr:last-child td { border-bottom: 0; }
+  .t :global(a) { color: var(--accent); font-weight: 600; }
+  /* La dernière colonne (« Avec Stagnum ») ressort. */
+  .t.highlight thead th:last-child { background: var(--accent); }
+  .t.highlight tbody td:last-child { background: #F1FAF9; color: var(--ink); font-weight: 550; }
+  @media (max-width: 640px) {
+    .t { font-size: .9rem; }
+    .t th, .t td { padding: 12px 14px; }
+  }
 
   .steps { list-style: none; margin: 0; padding: 0; display: grid; grid-template-columns: repeat(var(--n), minmax(0, 1fr)); gap: 28px; position: relative; }
   .steps::before { content: ""; position: absolute; left: 12%; right: 12%; top: 31px; height: 3px; border-radius: 3px; background: linear-gradient(90deg, #1799A1, #EC7F51 50%, #0B3D42); opacity: .35; }

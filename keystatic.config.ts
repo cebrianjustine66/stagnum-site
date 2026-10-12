@@ -111,6 +111,29 @@ const blocks = () =>
           background: fields.select({ label: 'Couleur de fond', options: BACKGROUNDS, defaultValue: 'sable' }),
         }),
       },
+      tableau: {
+        label: 'Tableau à trois colonnes',
+        itemLabel: (p) => `Tableau · ${p.fields.title.value}`,
+        schema: fields.object({
+          title: fields.text({ label: 'Titre', description: HL, defaultValue: 'Votre titre' }),
+          intro: long('Phrase d’introduction (facultatif)', LINK),
+          head: group('En-têtes des colonnes', {
+            first: text('Première colonne', 'Peut rester vide.'),
+            second: text('Deuxième colonne'),
+            third: text('Troisième colonne'),
+          }),
+          rows: fields.array(
+            fields.object({
+              label: text('Première colonne'),
+              a: long('Deuxième colonne', LINK),
+              b: long('Troisième colonne', LINK),
+            }),
+            { label: 'Lignes', itemLabel: (p) => p.fields.label.value || 'Nouvelle ligne' },
+          ),
+          highlight: fields.checkbox({ label: 'Mettre en avant la dernière colonne', description: 'Pour un tableau « sans Stagnum / avec Stagnum ».', defaultValue: true }),
+          background: fields.select({ label: 'Couleur de fond', options: BACKGROUNDS.slice(0, 2), defaultValue: 'sable' }),
+        }),
+      },
       cartes: {
         label: 'Cartes : une rangée d’encadrés avec icône',
         itemLabel: (p) => `Cartes · ${p.fields.title.value || `${p.fields.cards.elements.length} carte(s)`}`,
@@ -173,7 +196,7 @@ const blocks = () =>
     },
     {
       label: 'Blocs supplémentaires',
-      description: 'Des sections en plus, affichées en bas de la page dans l’ordre choisi. Cliquez sur « Ajouter » pour en ajouter une, glissez-les pour les réordonner.',
+      description: 'Des sections en plus, affichées dans l’ordre choisi : en bas de la page, ou avant les questions fréquentes sur une page de fonctionnalité. Cliquez sur « Ajouter » pour en ajouter une, glissez-les pour les réordonner.',
     },
   );
 
@@ -310,7 +333,8 @@ export default config({
           'L’encadré « Vous dites », affiché en haut de page quand aucune démonstration n’est choisie.',
         ),
         included: text('Pastille sous les boutons (atouts)', 'Exemple : Incluse avec la brique Factures. Le site ajoute « , sans supplément ».'),
-        points: list('Liste « Ce qu’il fait pour vous »', 'Les coches de l’encadré turquoise.'),
+        pointsTitle: text('Titre de l’encadré turquoise', `Propre à la page, avec le nom de la brique : « Ce que fait *la brique Devis* ». Laissez vide pour le titre commun. ${HL}`),
+        points: list('Liste de l’encadré turquoise', 'Les coches de l’encadré.'),
         sections: fields.array(
           fields.object({
             h2: text('Titre'),

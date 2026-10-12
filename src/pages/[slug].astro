@@ -51,7 +51,7 @@ const stepColors = ['#1799A1', '#EC7F51', '#0B3D42'];
   <section class="what">
     <div class="wrap what-grid">
       <aside class="what-side on-deep water reveal">
-        <h2 set:html={rich(c.landing.pointsTitle)} />
+        <h2 set:html={rich(page.pointsTitle || c.landing.pointsTitle)} />
         <ul class="checks">
           {page.points.map((p) => <li set:html={rich(p)} />)}
         </ul>
@@ -70,6 +70,8 @@ const stepColors = ['#1799A1', '#EC7F51', '#0B3D42'];
       </ol>
     </div>
   </section>
+
+  <Blocks blocks={page.blocks} />
 
   <Faq items={page.faq} />
 
@@ -106,8 +108,6 @@ const stepColors = ['#1799A1', '#EC7F51', '#0B3D42'];
       </nav>
     </div>
   </section>
-
-  <Blocks blocks={page.blocks} />
 
   <Cta />
 </Base>

@@ -9,6 +9,7 @@
     "done": []
   },
   "included": "Incluse avec la brique Factures",
+  "pointsTitle": "La facturation électronique *dans Stagnum*",
   "points": [
     "Réception des factures électroniques de vos fournisseurs",
     "Émission de vos factures au format exigé",
@@ -49,9 +50,90 @@
     {
       "q": "Mes factures aux particuliers sont-elles concernées ?",
       "a": "Elles ne passent pas par le circuit de la facture électronique, mais leurs données doivent être transmises à l’administration. Stagnum gère cette transmission."
+    },
+    {
+      "q": "Un PDF envoyé par e-mail est-il une facture électronique ?",
+      "a": "Non. Une facture électronique est émise dans un format exigé par la réforme et passe par un circuit dédié. Une facture envoyée en PDF par e-mail ne suffira plus."
+    },
+    {
+      "q": "Faut-il un second logiciel pour la facturation électronique ?",
+      "a": "Non. Stagnum reçoit et émet les factures électroniques : vous n’avez ni second outil à acheter, ni double saisie."
     }
   ],
-  "blocks": [],
+  "blocks": [
+    {
+      "discriminant": "tableau",
+      "value": {
+        "title": "Le calendrier de *la facturation électronique*",
+        "intro": "",
+        "head": {
+          "first": "Date",
+          "second": "Obligation",
+          "third": "Entreprises concernées"
+        },
+        "rows": [
+          {
+            "label": "1er septembre 2026",
+            "a": "Recevoir des factures électroniques",
+            "b": "Toutes les entreprises, micro-entreprises comprises"
+          },
+          {
+            "label": "1er septembre 2027",
+            "a": "Émettre des factures électroniques entre professionnels",
+            "b": "TPE, PME et micro-entreprises"
+          }
+        ],
+        "highlight": false,
+        "background": "sable"
+      }
+    },
+    {
+      "discriminant": "tableau",
+      "value": {
+        "title": "Quelles factures d’un pisciniste *sont concernées*",
+        "intro": "",
+        "head": {
+          "first": "Votre client",
+          "second": "Ce qui s’applique",
+          "third": "Ce que fait Stagnum"
+        },
+        "rows": [
+          {
+            "label": "Un professionnel : syndic, camping, hôtel, collectivité, autre entreprise",
+            "a": "La facture passe par le circuit électronique",
+            "b": "Il la met au format exigé et la transmet"
+          },
+          {
+            "label": "Un particulier",
+            "a": "Pas de facture électronique, mais des données à transmettre à l’administration",
+            "b": "Il gère cette transmission"
+          }
+        ],
+        "highlight": true,
+        "background": "clair"
+      }
+    },
+    {
+      "discriminant": "etapes",
+      "value": {
+        "title": "Ce que vous avez *à faire*",
+        "steps": [
+          {
+            "title": "Prenez la brique Factures",
+            "text": "La facturation électronique en fait partie, sans option ni second abonnement."
+          },
+          {
+            "title": "Facturez comme d’habitude",
+            "text": "À l’écran ou à la voix, sans changer vos habitudes."
+          },
+          {
+            "title": "Stagnum transmet",
+            "text": "Il met la facture au format exigé et l’envoie par le circuit électronique."
+          }
+        ]
+      }
+    }
+  ],
   "order": 9,
   "withBricks": "Avec la brique Factures",
   "title": "Logiciel de facturation électronique pisciniste | Stagnum",

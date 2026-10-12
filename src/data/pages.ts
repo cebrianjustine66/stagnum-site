@@ -18,6 +18,7 @@ export type Landing = {
   lead: string;
   voice?: { said: string; done: string[] };
   sections: { h2: string; text: string }[];
+  pointsTitle?: string; // titre de l'encadré propre à la page ; sinon celui de commun.json
   points: string[];
   faq: { q: string; a: string }[];
   blocks: Block[];

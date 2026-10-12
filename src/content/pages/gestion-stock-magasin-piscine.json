@@ -13,6 +13,7 @@
     ]
   },
   "included": "",
+  "pointsTitle": "Ce que fait *la brique Inventaire*",
   "points": [
     "Inventaire sans feuille de comptage ni ressaisie",
     "Suivi des produits qui baissent et de ceux qui dorment",
@@ -53,9 +54,88 @@
     {
       "q": "Le stock est-il limité en nombre de références ?",
       "a": "Non. Le stockage est inclus dans Stagnum, sans supplément."
+    },
+    {
+      "q": "Un pisciniste sans magasin peut-il gérer son stock ?",
+      "a": "Oui. La brique Inventaire fonctionne de la même façon pour le stock d’un véhicule ou d’un dépôt."
+    },
+    {
+      "q": "Comment savoir quoi commander avant la saison ?",
+      "a": "Stagnum vous montre les produits qui baissent et ceux qui dorment en réserve, pour commander au bon moment."
     }
   ],
-  "blocks": [],
+  "blocks": [
+    {
+      "discriminant": "tableau",
+      "value": {
+        "title": "La gestion du stock, *avant et avec Stagnum*",
+        "intro": "",
+        "head": {
+          "first": "",
+          "second": "Sans Stagnum",
+          "third": "Avec la brique Inventaire"
+        },
+        "rows": [
+          {
+            "label": "Inventaire",
+            "a": "Compter, noter, puis ressaisir",
+            "b": "Compter et annoncer : la fiche se met à jour"
+          },
+          {
+            "label": "Entre deux inventaires",
+            "a": "Des quantités qui dérivent",
+            "b": "Un stock tenu à jour par la Caisse et les Achats"
+          },
+          {
+            "label": "Commandes de saison",
+            "a": "Au jugé",
+            "b": "D’après les produits qui baissent et ceux qui dorment"
+          },
+          {
+            "label": "Stock du véhicule",
+            "a": "Rarement suivi",
+            "b": "Suivi comme celui du magasin"
+          }
+        ],
+        "highlight": true,
+        "background": "sable"
+      }
+    },
+    {
+      "discriminant": "etapes",
+      "value": {
+        "title": "Un inventaire *en trois temps*",
+        "steps": [
+          {
+            "title": "Faites le tour de la réserve",
+            "text": "Vous annoncez ou saisissez ce que vous comptez, référence par référence."
+          },
+          {
+            "title": "Stagnum met les fiches à jour",
+            "text": "Il enregistre les quantités et signale les écarts à vérifier."
+          },
+          {
+            "title": "Vérifiez les écarts",
+            "text": "À la fin du tour, l’inventaire est fait, sans feuille à recopier le soir."
+          }
+        ]
+      }
+    },
+    {
+      "discriminant": "liste",
+      "value": {
+        "title": "Où s’utilise *la brique Inventaire*",
+        "intro": "Avec ou sans magasin, elle fonctionne de la même façon.",
+        "items": [
+          "En magasin, dans la réserve",
+          "Au dépôt",
+          "Dans le véhicule d’un pisciniste indépendant",
+          "Au clavier ou [à la voix](/pilotage-vocal/), les bras chargés"
+        ],
+        "background": "fonce"
+      }
+    }
+  ],
   "order": 6,
   "withBricks": "",
   "title": "Gestion de stock pour magasin de piscine | Stagnum",

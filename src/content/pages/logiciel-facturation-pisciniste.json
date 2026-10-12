@@ -13,6 +13,7 @@
     ]
   },
   "included": "",
+  "pointsTitle": "Ce que fait *la brique Factures*",
   "points": [
     "Factures créées à partir d’un devis ou d’un chantier",
     "Relances envoyées automatiquement, au délai que vous réglez",
@@ -58,9 +59,94 @@
     {
       "q": "Puis-je utiliser la facturation sans la brique Devis ?",
       "a": "Oui. Chaque brique fonctionne seule. Si vous prenez aussi les devis, un devis accepté se transforme en facture sans ressaisie."
+    },
+    {
+      "q": "Une facture peut-elle partir sans que je la relise ?",
+      "a": "Stagnum prépare la facture à partir du devis ou du chantier, et vous la relisez avant l’envoi. Seul ce que vous avez choisi d’automatiser, comme les relances, part tout seul."
+    },
+    {
+      "q": "Peut-on changer le délai de relance ?",
+      "a": "Oui. Vous réglez le nombre de jours après l’échéance, et vous pouvez modifier ce réglage quand vous voulez."
     }
   ],
-  "blocks": [],
+  "blocks": [
+    {
+      "discriminant": "tableau",
+      "value": {
+        "title": "La facturation, *avant et avec Stagnum*",
+        "intro": "",
+        "head": {
+          "first": "",
+          "second": "Sans Stagnum",
+          "third": "Avec la brique Factures"
+        },
+        "rows": [
+          {
+            "label": "Création de la facture",
+            "a": "Ressaisie à partir du devis",
+            "b": "Reprise du devis ou du chantier, à relire"
+          },
+          {
+            "label": "Moment de l’envoi",
+            "a": "En fin de mois, quand on a le temps",
+            "b": "Le jour où le travail est fini"
+          },
+          {
+            "label": "Relances de paiement",
+            "a": "À faire à la main, souvent repoussées",
+            "b": "Envoyées toutes seules, au délai que vous réglez"
+          },
+          {
+            "label": "Suivi des paiements",
+            "a": "Un tableur à côté",
+            "b": "Un seul écran : payées, à venir, en retard"
+          },
+          {
+            "label": "Facturation électronique",
+            "a": "Un outil de plus à trouver",
+            "b": "Comprise dans la brique"
+          }
+        ],
+        "highlight": true,
+        "background": "sable"
+      }
+    },
+    {
+      "discriminant": "etapes",
+      "value": {
+        "title": "Une facture payée, *en trois étapes*",
+        "steps": [
+          {
+            "title": "La facture se prépare",
+            "text": "À partir du devis ou du chantier, sans ressaisie. Vous n’avez qu’à la relire."
+          },
+          {
+            "title": "Elle part le jour même",
+            "text": "Vous facturez en fin d’intervention, pas en fin de mois."
+          },
+          {
+            "title": "La relance suit",
+            "text": "Si la facture n’est pas payée au délai que vous avez réglé, la relance part automatiquement."
+          }
+        ]
+      }
+    },
+    {
+      "discriminant": "liste",
+      "value": {
+        "title": "Ce qui est compris *dans la brique Factures*",
+        "intro": "Pas d’option à ajouter : tout ce qui suit vient avec la brique.",
+        "items": [
+          "Les relances de paiement automatiques",
+          "[La facturation électronique](/facturation-electronique-pisciniste/), en réception et en émission",
+          "Le suivi des factures payées, à venir et en retard",
+          "[La base clients](/fichier-client-pisciniste/), commune à toutes vos briques",
+          "L’usage au clavier ou [à la voix](/pilotage-vocal/)"
+        ],
+        "background": "fonce"
+      }
+    }
+  ],
   "order": 2,
   "withBricks": "",
   "title": "Logiciel de facturation pour pisciniste | Stagnum",

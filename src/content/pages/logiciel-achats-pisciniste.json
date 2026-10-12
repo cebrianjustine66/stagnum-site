@@ -9,6 +9,7 @@
     "done": []
   },
   "included": "",
+  "pointsTitle": "Ce que fait *la brique Achats*",
   "points": [
     "Achats créés à partir du bon de livraison",
     "Aucune référence à retaper ligne par ligne",
@@ -49,9 +50,88 @@
     {
       "q": "Faut-il la brique Inventaire pour utiliser les achats ?",
       "a": "Non. La brique Achats fonctionne seule. Avec l’Inventaire, les quantités reçues mettent votre stock à jour."
+    },
+    {
+      "q": "Faut-il retaper les références du fournisseur ?",
+      "a": "Non. Les lignes viennent du bon de livraison : articles, quantités et prix. Il vous reste à vérifier et à valider."
+    },
+    {
+      "q": "Les achats servent-ils au suivi des chantiers ?",
+      "a": "Oui, si vous avez la brique Chantiers : vos coûts de matériaux sont justes, parce qu’ils viennent des achats saisis."
     }
   ],
-  "blocks": [],
+  "blocks": [
+    {
+      "discriminant": "tableau",
+      "value": {
+        "title": "La saisie des achats, *avant et avec Stagnum*",
+        "intro": "",
+        "head": {
+          "first": "",
+          "second": "Sans Stagnum",
+          "third": "Avec la brique Achats"
+        },
+        "rows": [
+          {
+            "label": "Saisie d’une livraison",
+            "a": "Référence par référence, à la main",
+            "b": "Lue sur le bon de livraison"
+          },
+          {
+            "label": "Temps passé",
+            "a": "Une demi-heure pour quarante lignes",
+            "b": "Le temps de vérifier et de valider"
+          },
+          {
+            "label": "Erreurs de référence",
+            "a": "Découvertes plus tard, dans le stock",
+            "b": "Contrôlées ligne par ligne avant de valider"
+          },
+          {
+            "label": "Stock et coûts de chantier",
+            "a": "À mettre à jour séparément",
+            "b": "Mis à jour avec les briques Inventaire et Chantiers"
+          }
+        ],
+        "highlight": true,
+        "background": "sable"
+      }
+    },
+    {
+      "discriminant": "etapes",
+      "value": {
+        "title": "Du bon de livraison *à l’achat saisi*",
+        "steps": [
+          {
+            "title": "Déposez le bon de livraison",
+            "text": "Dans Stagnum, à la réception de la commande."
+          },
+          {
+            "title": "Vérifiez les lignes lues",
+            "text": "Articles, quantités, prix : vous corrigez en un geste si la livraison ne correspond pas à la commande."
+          },
+          {
+            "title": "Validez",
+            "text": "L’achat est enregistré. Rien n’est saisi sans votre accord."
+          }
+        ]
+      }
+    },
+    {
+      "discriminant": "liste",
+      "value": {
+        "title": "À quoi sert *un achat bien saisi*",
+        "intro": "",
+        "items": [
+          "Un stock juste, avec [la brique Inventaire](/gestion-stock-magasin-piscine/)",
+          "Des coûts de matériaux exacts sur [vos chantiers](/suivi-chantier-piscine/)",
+          "Moins d’erreurs de référence à rattraper",
+          "Plus de recopie à la main à chaque livraison"
+        ],
+        "background": "fonce"
+      }
+    }
+  ],
   "order": 4,
   "withBricks": "",
   "title": "Logiciel de gestion des achats pour pisciniste | Stagnum",

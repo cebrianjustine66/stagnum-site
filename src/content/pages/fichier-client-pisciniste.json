@@ -9,6 +9,7 @@
     "done": []
   },
   "included": "Incluse avec Devis, Factures, Chantiers, Caisse et Analyse d’eau",
+  "pointsTitle": "Ce que contient *la base clients*",
   "points": [
     "Incluse avec Devis, Factures, Chantiers, Caisse et Analyse d’eau",
     "Une fiche par client, avec son bassin",
@@ -49,9 +50,94 @@
     {
       "q": "Le nombre de clients est-il limité ?",
       "a": "Non. Le stockage est inclus dans Stagnum, sans supplément."
+    },
+    {
+      "q": "Plusieurs magasins peuvent-ils partager le même fichier client ?",
+      "a": "Oui. Si vous reliez vos magasins, ils partagent le même fichier : un client connu dans l’un est reconnu dans l’autre."
+    },
+    {
+      "q": "Qu’y a-t-il dans la fiche d’un client ?",
+      "a": "Le propriétaire et sa piscine : dimensions, équipements et historique des interventions, avec ses devis, ses factures, ses chantiers, ses achats et ses analyses d’eau selon vos briques."
     }
   ],
-  "blocks": [],
+  "blocks": [
+    {
+      "discriminant": "tableau",
+      "value": {
+        "title": "Ce que contient *la fiche d’un client*",
+        "intro": "",
+        "head": {
+          "first": "Dans la fiche",
+          "second": "Ce que vous y trouvez",
+          "third": "Avec quelle brique"
+        },
+        "rows": [
+          {
+            "label": "Le bassin",
+            "a": "Ses dimensions, ses équipements, l’historique des interventions",
+            "b": "Toutes celles qui utilisent la base clients"
+          },
+          {
+            "label": "Devis et factures",
+            "a": "Les documents du client, au même endroit",
+            "b": "[Devis](/logiciel-devis-piscine/), [Factures](/logiciel-facturation-pisciniste/)"
+          },
+          {
+            "label": "Chantiers",
+            "a": "Les chantiers réalisés chez lui",
+            "b": "[Chantiers](/suivi-chantier-piscine/)"
+          },
+          {
+            "label": "Achats au magasin",
+            "a": "Ce qu’il a acheté, vente après vente",
+            "b": "[Caisse](/logiciel-caisse-magasin-piscine/)"
+          },
+          {
+            "label": "Analyses d’eau",
+            "a": "Les analyses de son bassin",
+            "b": "[Analyse d’eau](/logiciel-analyse-eau-piscine/)"
+          }
+        ],
+        "highlight": false,
+        "background": "sable"
+      }
+    },
+    {
+      "discriminant": "etapes",
+      "value": {
+        "title": "Retrouver un client *en quelques secondes*",
+        "steps": [
+          {
+            "title": "Nommez le client",
+            "text": "Au clavier ou à la voix : « ouvre la fiche de Madame Martin »."
+          },
+          {
+            "title": "Sa fiche s’ouvre",
+            "text": "Son bassin, ses achats, ses analyses d’eau et ses chantiers sont au même endroit."
+          },
+          {
+            "title": "Vous le conseillez",
+            "text": "Sans lui reposer les mêmes questions."
+          }
+        ]
+      }
+    },
+    {
+      "discriminant": "liste",
+      "value": {
+        "title": "Les briques *qui apportent la base clients*",
+        "intro": "Dès que vous prenez l’une de ces briques, la base clients est là, sans ligne en plus sur votre abonnement.",
+        "items": [
+          "Devis",
+          "Factures",
+          "Chantiers",
+          "Caisse",
+          "Analyse d’eau"
+        ],
+        "background": "fonce"
+      }
+    }
+  ],
   "order": 8,
   "withBricks": "Avec Devis, Factures, Chantiers, Caisse et Analyse d’eau",
   "title": "Fichier client et CRM pour pisciniste | Stagnum",

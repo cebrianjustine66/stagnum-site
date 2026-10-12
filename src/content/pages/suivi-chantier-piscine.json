@@ -13,6 +13,7 @@
     ]
   },
   "included": "",
+  "pointsTitle": "Ce que fait *la brique Chantiers*",
   "points": [
     "Une fiche par chantier, avec son avancement",
     "Rentabilité calculée chantier par chantier",
@@ -53,9 +54,88 @@
     {
       "q": "Le suivi de chantier fonctionne-t-il pour la rénovation et l’entretien ?",
       "a": "Oui. Une construction, une rénovation de liner ou une intervention d’entretien se suivent de la même façon : une fiche, des coûts, une marge."
+    },
+    {
+      "q": "Peut-on suivre un chantier depuis un téléphone ?",
+      "a": "Oui. L’application mobile est incluse dans la brique Chantiers, et la saisie peut se faire à la voix, sans quitter le chantier."
+    },
+    {
+      "q": "Qui voit l’avancement d’un chantier ?",
+      "a": "Toute l’équipe. Le bureau suit l’avancement sans appeler le technicien, qui a l’adresse, le détail du devis et l’historique du client avec lui."
     }
   ],
-  "blocks": [],
+  "blocks": [
+    {
+      "discriminant": "tableau",
+      "value": {
+        "title": "Le suivi de chantier, *avant et avec Stagnum*",
+        "intro": "",
+        "head": {
+          "first": "",
+          "second": "Sans Stagnum",
+          "third": "Avec la brique Chantiers"
+        },
+        "rows": [
+          {
+            "label": "Avancement",
+            "a": "Des appels entre le bureau et le terrain",
+            "b": "Une fiche que toute l’équipe voit"
+          },
+          {
+            "label": "Heures passées",
+            "a": "Notées de mémoire, en fin de semaine",
+            "b": "Dictées sur place, au moment où elles sont faites"
+          },
+          {
+            "label": "Marge du chantier",
+            "a": "Calculée après coup, dans un tableur",
+            "b": "Visible pendant que le chantier avance"
+          },
+          {
+            "label": "Informations du client",
+            "a": "Restées au bureau",
+            "b": "Adresse, devis et historique dans la poche du technicien"
+          }
+        ],
+        "highlight": true,
+        "background": "sable"
+      }
+    },
+    {
+      "discriminant": "etapes",
+      "value": {
+        "title": "Comment se suit *un chantier de piscine*",
+        "steps": [
+          {
+            "title": "Le chantier a sa fiche",
+            "text": "Avec son avancement et le détail du devis. Si vous avez la brique Devis, un devis accepté devient un chantier sans ressaisie."
+          },
+          {
+            "title": "Le terrain note ce qui se passe",
+            "text": "Une étape terminée, des heures en plus, des matériaux utilisés : sur le téléphone, [à la voix](/pilotage-vocal/)."
+          },
+          {
+            "title": "Vous lisez la marge",
+            "text": "Stagnum compare le prix vendu aux coûts enregistrés. Vous savez si le chantier a été rentable, et pourquoi."
+          }
+        ]
+      }
+    },
+    {
+      "discriminant": "liste",
+      "value": {
+        "title": "Les coûts qui entrent *dans la marge d’un chantier*",
+        "intro": "Plus vous notez ce qui se passe sur le terrain, plus le calcul est juste.",
+        "items": [
+          "Les matériaux utilisés",
+          "Les heures réellement passées, pas les heures prévues",
+          "Les déplacements et les frais",
+          "Avec [la brique Achats](/logiciel-achats-pisciniste/), des coûts de matériaux tirés de vos vraies livraisons"
+        ],
+        "background": "fonce"
+      }
+    }
+  ],
   "order": 3,
   "withBricks": "",
   "title": "Logiciel de suivi de chantier piscine | Stagnum",
