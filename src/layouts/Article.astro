@@ -128,8 +128,7 @@ const article = {
   .article-body ol { counter-reset: n; }
   .article-body ol > li { counter-increment: n; position: relative; padding: 14px 18px 14px 62px; border-radius: 16px; background: #fff; border: 1px solid var(--border); }
   .article-body ol > li::before { content: counter(n); position: absolute; left: 16px; top: 12px; width: 32px; height: 32px; border-radius: 10px; background: var(--sun); color: #2A1206; font: 800 1rem var(--font-display); display: grid; place-items: center; }
-  .article-body table { width: 100%; border-collapse: separate; border-spacing: 0; margin: 1.6em 0; font-size: .97rem; line-height: 1.45; background: #fff; border-radius: 18px; overflow: hidden; box-shadow: var(--lift); border: 1px solid var(--border); display: block; overflow-x: auto; }
-  .article-body table tbody, .article-body table thead { display: table; width: 100%; table-layout: auto; }
+  .article-body table { width: 100%; border-collapse: separate; border-spacing: 0; margin: 1.6em 0; font-size: .97rem; line-height: 1.45; background: #fff; border-radius: 18px; overflow: hidden; box-shadow: var(--lift); border: 1px solid var(--border); }
   .article-body th, .article-body td { text-align: left; padding: 13px 16px; border-bottom: 1px solid var(--border); vertical-align: top; }
   .article-body thead th { background: var(--accent); color: #fff; font-weight: 700; border: 0; }
   .article-body tr:last-child td { border-bottom: 0; }
@@ -147,6 +146,8 @@ const article = {
     .article-body ol > li { padding: 12px 14px 12px 52px; }
     .article-body ol > li::before { left: 12px; top: 11px; width: 28px; height: 28px; font-size: .9rem; }
     .article-body th, .article-body td { padding: 10px 12px; font-size: .88rem; }
+    /* Sur téléphone, un tableau trop large défile ; en-tête et lignes restent dans le même tableau, donc alignés. */
+    .article-body table { display: block; overflow-x: auto; }
     .article-body h2:last-of-type { padding: 18px 18px 4px 38px; }
     .article-body h2:last-of-type::before { left: 18px; top: calc(18px + .32em); }
     .article-body h2:last-of-type + ul { padding: 8px 18px 18px; }
